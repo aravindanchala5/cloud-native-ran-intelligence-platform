@@ -220,3 +220,26 @@ __marimo__/
 .cursor/*
 context/*
 AGENTS.md
+
+# --- Secrets, credentials & IaC state (defense-in-depth) ---
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.crt
+*.keystore
+credentials
+credentials.json
+kubeconfig
+*.kubeconfig
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+secrets/
+*.secret
+
+scripts/

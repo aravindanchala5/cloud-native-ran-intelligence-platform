@@ -1,0 +1,15 @@
+# Version management via bump-my-version.
+# Usage: `make bump PART=patch|minor|major` (i.e. `uv run bump-my-version bump <part>`).
+
+[tool.bumpversion]
+current_version = "0.1.0"
+allow_dirty = false
+commit = true
+tag = true
+tag_name = "v{new_version}"
+message = "chore(release): v{new_version}"
+
+[[tool.bumpversion.files]]
+filename = "pyproject.toml"
+search = 'version = "{current_version}"'
+replace = 'version = "{new_version}"'

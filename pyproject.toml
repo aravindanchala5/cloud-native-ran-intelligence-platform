@@ -1,0 +1,26 @@
+# Repo-level tooling, docs, and dev environment (uv workspace root).
+# Application packages: python/ (ranintel, a workspace member), services/ (Go), apps/ (TS).
+# This root is intentionally NOT a distributable package.
+
+[project]
+name = "cloud-native-ran-intelligence-platform"
+version = "0.1.0"
+description = "Repo tooling, docs, and dev environment for the Cloud-Native 5G RAN Intelligence Platform."
+requires-python = ">=3.13"
+
+[tool.uv]
+package = false
+
+[tool.uv.workspace]
+members = ["python"]
+
+[dependency-groups]
+docs = ["sphinx>=7,<9"]
+dev = ["pre-commit>=3.8", "bump-my-version>=0.28"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]

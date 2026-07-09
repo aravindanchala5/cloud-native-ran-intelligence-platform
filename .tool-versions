@@ -1,0 +1,6 @@
+# Intended toolchain (asdf / mise). Major pins; resolvers pick the latest patch.
+# Node & pnpm match aravindanchala.com (shared deploy toolchain).
+golang 1.24
+python 3.13
+nodejs 24
+pnpm 11
